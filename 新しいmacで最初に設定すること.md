@@ -37,6 +37,9 @@
     - Caps Lockキーで英字入力モードと切り替える、にチェックを入れる
 
 ## その他
+- フォント（Cica）の追加
+  - https://github.com/miiton/Cica/releases/latest からフォントデータをダウンロード
+  - zip を解凍してフォントをインストール
 - デスクトップ
   - Dockから不要なアプリを削除する
 - vim
