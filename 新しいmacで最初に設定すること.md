@@ -48,3 +48,5 @@
   - Dockから不要なアプリを削除する
 - vim
   - vimを起動して `:PlugInstall` を実行する　
+- Alfred
+  - 環境設定 > Features > Web Bookmarks > Google Chrome Bookmarks にチェックを入れる
