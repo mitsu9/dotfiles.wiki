@@ -51,3 +51,5 @@
   - vimを起動して `:PlugInstall` を実行する　
 - Alfred
   - 環境設定 > Features > Web Bookmarks > Google Chrome Bookmarks にチェックを入れる
+- メニューバー
+  - 不要なアプリを削除する
