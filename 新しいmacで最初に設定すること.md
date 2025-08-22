@@ -53,3 +53,7 @@
   - 環境設定 > Features > Web Bookmarks > Google Chrome Bookmarks にチェックを入れる
 - メニューバー
   - 不要なアプリを削除する
+- finder
+  - 隠しファイル表示: Command + Shift + .
+  - よく使う項目に追加
+    - 検索してフォルダをドラッグすればOK 
