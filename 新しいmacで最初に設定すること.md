@@ -69,3 +69,5 @@
     - カメラ位置やフィルターなどの設定 
 - obsidian
   - 設定 > Obsidianについて > ログイン
+- ターミナルでやること
+  - gh auth login
