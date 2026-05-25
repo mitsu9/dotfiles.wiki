@@ -71,3 +71,6 @@
   - 設定 > Obsidianについて > ログイン
 - ターミナルでやること
   - gh auth login
+- AI関連
+  - 各種AIのログイン
+  - MCPのログイン 
